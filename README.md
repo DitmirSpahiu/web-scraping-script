@@ -78,20 +78,6 @@ The code includes error handling for:
 - API request failures
 - Missing exchange rate data
 
-## GitHub Readiness
-
-This project is structured for easy publication on GitHub:
-- Clear project structure
-- Comprehensive README
-- Well-documented code with docstrings
-- Dependency management with requirements.txt
-
-Example commit messages:
-- "Initial commit: Add web scraping and API integration code"
-- "Add requirements.txt and README.md"
-- "Improve error handling in scraping function"
-- "Add CSV export functionality"
-
 ## Notes
 
 - The scraping targets books.toscrape.com, a site designed for web scraping practice
